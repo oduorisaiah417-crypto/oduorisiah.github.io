@@ -21,6 +21,8 @@
 
 
 <section>
+
+    <!-- ABOUT -->
     <h2>About Me</h2>
     <p>
         I am an IT student with a strong interest in web development,
@@ -28,21 +30,58 @@
         practical solutions that solve real-world problems.
     </p>
 
-    <h2>Skills</h2>
-    <ul>
-        <li>HTML & CSS</li>
-        <li>JavaScript</li>
-        <li>Python / PHP</li>
-        <li>MySQL</li>
-        <li>Git & GitHub</li>
-    </ul>
+    <!-- SKILLS -->
+<h2>Skills</h2>
+<ul>
+    <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
+    <li><strong>Backend:</strong> Python, PHP</li>
+    <li><strong>Database:</strong> MySQL</li>
+    <li><strong>Tools:</strong> Git, GitHub</li>
+</ul>
 
+
+    <!-- PROJECTS WITH IMAGES & VIDEO -->
     <h2>Projects</h2>
-    <ul>
-        <li>Personal Portfolio Website</li>
-        <li>Student Management System</li>
-        <li>Company Product Catalog</li>
-    </ul>
+
+    <div class="project">
+        <img src="assets/images/project1.jpg" alt="Personal Portfolio Website">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+            A personal website built to showcase my skills, projects,
+            and contact information.
+        </p>
+    </div>
+
+    <div class="project">
+        <img src="assets/images/project2.jpg" alt="Student Management System">
+        <h3>Student Management System</h3>
+        <p>
+            A system designed to manage student records and academic information.
+        </p>
+    </div>
+
+    <div class="project">
+        <video controls>
+            <source src="assets/videos/demo.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <h3>JavaScript Project Demo</h3>
+        <p>
+            A short video demonstrating a JavaScript-based interactive feature.
+        </p>
+    </div>
+
+    <!-- JAVASCRIPT MINI PROJECT -->
+    <div class="container">
+        <h2>JavaScript Mini Project</h2>
+
+        <div class="card">
+            <p>Button Click Counter</p>
+            <h3 id="count">0</h3>
+            <button class="btn" onclick="increase()">Click Me</button>
+        </div>
+    </div>
+
 </section>
 
 
@@ -52,3 +91,4 @@
 
 </body>
 </html>
+
